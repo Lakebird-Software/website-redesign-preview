@@ -8,7 +8,7 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "mkdir -p public/scripts && npx --yes esbuild@0.28.2 src/scripts/site.ts --bundle --format=esm --platform=browser --target=es2022 --outfile=public/scripts/site.js && astro build",
     "preview": "astro preview"
   },
   "dependencies": {
