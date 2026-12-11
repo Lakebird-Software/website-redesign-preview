@@ -119,6 +119,6 @@ const socialImage = new URL(`${base}social-preview.svg`, siteUrl);
 
     <div class="page-grain" aria-hidden="true"></div>
 
-    <script src="../scripts/site-entry.js"></script>
+    <script is:inline type="module" src={`${base}scripts/site.js`}></script>
   </body>
 </html>
